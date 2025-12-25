@@ -1,0 +1,241 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Warm Library Theme - Light Mode */
+    --background: 35 30% 97%;
+    --foreground: 25 30% 12%;
+
+    --card: 35 40% 99%;
+    --card-foreground: 25 30% 12%;
+
+    --popover: 35 40% 99%;
+    --popover-foreground: 25 30% 12%;
+
+    /* Warm Amber Primary */
+    --primary: 28 80% 45%;
+    --primary-foreground: 35 30% 98%;
+
+    /* Soft Cream Secondary */
+    --secondary: 35 30% 92%;
+    --secondary-foreground: 25 30% 20%;
+
+    /* Muted Tones */
+    --muted: 35 20% 90%;
+    --muted-foreground: 25 15% 45%;
+
+    /* Teal Accent */
+    --accent: 168 50% 35%;
+    --accent-foreground: 35 30% 98%;
+
+    --destructive: 0 70% 50%;
+    --destructive-foreground: 35 30% 98%;
+
+    --border: 35 25% 85%;
+    --input: 35 25% 88%;
+    --ring: 28 80% 45%;
+
+    --radius: 0.75rem;
+
+    /* Custom Library Colors */
+    --amber-glow: 35 90% 60%;
+    --paper: 40 35% 95%;
+    --leather: 25 45% 25%;
+    --forest: 160 35% 30%;
+    --gold: 45 85% 55%;
+
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(28, 80%, 45%) 0%, hsl(35, 70%, 55%) 50%, hsl(45, 85%, 60%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(35, 40%, 99%) 0%, hsl(35, 30%, 96%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(168, 50%, 35%) 0%, hsl(160, 40%, 45%) 100%);
+
+    /* Shadows */
+    --shadow-book: 0 10px 40px -10px hsl(25 30% 20% / 0.15);
+    --shadow-card: 0 4px 20px -4px hsl(25 30% 20% / 0.1);
+    --shadow-glow: 0 0 30px hsl(28 80% 45% / 0.2);
+
+    /* Sidebar */
+    --sidebar-background: 35 25% 96%;
+    --sidebar-foreground: 25 30% 20%;
+    --sidebar-primary: 28 80% 45%;
+    --sidebar-primary-foreground: 35 30% 98%;
+    --sidebar-accent: 35 30% 92%;
+    --sidebar-accent-foreground: 25 30% 20%;
+    --sidebar-border: 35 25% 88%;
+    --sidebar-ring: 28 80% 45%;
+
+    /* Typography */
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .dark {
+    /* Dark Library Theme */
+    --background: 220 25% 8%;
+    --foreground: 35 25% 92%;
+
+    --card: 220 20% 12%;
+    --card-foreground: 35 25% 92%;
+
+    --popover: 220 20% 12%;
+    --popover-foreground: 35 25% 92%;
+
+    /* Golden Amber Primary */
+    --primary: 35 85% 55%;
+    --primary-foreground: 220 25% 8%;
+
+    --secondary: 220 15% 18%;
+    --secondary-foreground: 35 25% 88%;
+
+    --muted: 220 15% 20%;
+    --muted-foreground: 35 15% 55%;
+
+    /* Teal Accent */
+    --accent: 168 45% 45%;
+    --accent-foreground: 220 25% 8%;
+
+    --destructive: 0 65% 55%;
+    --destructive-foreground: 35 30% 98%;
+
+    --border: 220 15% 20%;
+    --input: 220 15% 22%;
+    --ring: 35 85% 55%;
+
+    /* Custom Dark Colors */
+    --amber-glow: 35 90% 55%;
+    --paper: 220 15% 15%;
+    --leather: 25 35% 55%;
+    --forest: 160 40% 45%;
+    --gold: 45 85% 60%;
+
+    /* Dark Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(220, 25%, 12%) 0%, hsl(220, 20%, 18%) 50%, hsl(35, 50%, 25%) 100%);
+    --gradient-card: linear-gradient(180deg, hsl(220, 20%, 14%) 0%, hsl(220, 20%, 10%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(168, 45%, 40%) 0%, hsl(160, 35%, 50%) 100%);
+
+    /* Shadows */
+    --shadow-book: 0 10px 40px -10px hsl(0 0% 0% / 0.5);
+    --shadow-card: 0 4px 20px -4px hsl(0 0% 0% / 0.4);
+    --shadow-glow: 0 0 40px hsl(35 85% 55% / 0.15);
+
+    /* Sidebar Dark */
+    --sidebar-background: 220 20% 10%;
+    --sidebar-foreground: 35 25% 88%;
+    --sidebar-primary: 35 85% 55%;
+    --sidebar-primary-foreground: 220 25% 8%;
+    --sidebar-accent: 220 15% 18%;
+    --sidebar-accent-foreground: 35 25% 88%;
+    --sidebar-border: 220 15% 18%;
+    --sidebar-ring: 35 85% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-body {
+    font-family: var(--font-body);
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent;
+    background-image: var(--gradient-hero);
+  }
+
+  .bg-gradient-hero {
+    background: var(--gradient-hero);
+  }
+
+  .bg-gradient-card {
+    background: var(--gradient-card);
+  }
+
+  .shadow-book {
+    box-shadow: var(--shadow-book);
+  }
+
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+
+  .shadow-glow {
+    box-shadow: var(--shadow-glow);
+  }
+
+  .animate-float {
+    animation: float 6s ease-in-out infinite;
+  }
+
+  .animate-fade-up {
+    animation: fadeUp 0.6s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.4s ease-out forwards;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-muted/50 rounded-full;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-primary/30 rounded-full hover:bg-primary/50 transition-colors;
+}

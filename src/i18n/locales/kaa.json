@@ -1,0 +1,127 @@
+{
+  "common": {
+    "search": "Izlew",
+    "searchPlaceholder": "Kitap, avtor yamasa ISBN izlen'...",
+    "login": "Kiriw",
+    "logout": "Shıgıw",
+    "register": "Dizimnen ótiw",
+    "home": "Bas bet",
+    "catalog": "Katalog",
+    "myBooks": "Menin' kitaplarım",
+    "profile": "Profil",
+    "settings": "Sazlawlar",
+    "language": "Til",
+    "theme": "Tema",
+    "dark": "Qarańgı",
+    "light": "Jarıq"
+  },
+  "hero": {
+    "title": "Bilim Xazınasına Xosh Kelipsiz",
+    "subtitle": "5000 nan artıq kitaplardı úyreniń, band etińiz hám oqıń",
+    "browseBooks": "Kitaplardı kóriw",
+    "learnMore": "Tolıq"
+  },
+  "stats": {
+    "totalBooks": "Jámi kitaplar",
+    "activeReaders": "Aktiv oqıwshılar",
+    "booksLoaned": "Berilgen kitaplar",
+    "newArrivals": "Jańa kitaplar"
+  },
+  "categories": {
+    "title": "Kategoriyalar",
+    "fiction": "Kórkerm ádebiyat",
+    "science": "Ilim",
+    "history": "Tariyxq",
+    "technology": "Texnologiya",
+    "art": "Óner",
+    "philosophy": "Falsafa",
+    "children": "Balalar ushın",
+    "academic": "Ilimiy"
+  },
+  "books": {
+    "available": "Bar",
+    "borrowed": "Band etilgen",
+    "reserved": "Bron etilgen",
+    "reserve": "Bron etiw",
+    "borrow": "Alıw",
+    "return": "Qaytarıw",
+    "details": "Tolıq",
+    "author": "Avtor",
+    "isbn": "ISBN",
+    "publisher": "Baspa",
+    "year": "Jıl",
+    "pages": "Betler",
+    "language": "Til",
+    "category": "Kategoriya",
+    "copies": "Nusxalar"
+  },
+  "specialCollections": {
+    "title": "Kitapxonlıq Tańlawı",
+    "subtitle": "Oqıw tańlawları ushın usınıs etilgen kitaplar",
+    "viewAll": "Bárshesun kóriw"
+  },
+  "roles": {
+    "librarian": "Kitapxanashı",
+    "teacher": "Oqıtıwshı",
+    "student": "Student"
+  },
+  "notifications": {
+    "overdue": "Múddeti ótken kitaplar",
+    "dueToday": "Búgin qaytarıw kerek",
+    "newReservation": "Jańa bron"
+  },
+  "footer": {
+    "about": "Biz haqqımızda",
+    "contact": "Baylanıs",
+    "help": "Járdem",
+    "terms": "Paydalanıw shártleri",
+    "privacy": "Kupiyalılıq siyasatı",
+    "copyright": "© 2024 Kitapxana Basqarıw Sisteması. Barlıq huqıqlar qorgalgan.",
+    "description": "Bilim xazınasına xosh kelipsiz. 5000 nan artıq kitaplardı úyreniń hám oqıń.",
+    "address": "Tashkent qalası, Universitet ko'chesi 4"
+  },
+  "catalog": {
+    "title": "Katalog",
+    "subtitle": "Barlıq kitaplardı kóriw hám kerekli bag'ısın tanlaw",
+    "categoryPlaceholder": "Kategoriya",
+    "sortPlaceholder": "Sarıqlaw",
+    "sortByTitle": "Atama boyınsha",
+    "sortByAuthor": "Avtor boyınsha",
+    "sortByYear": "Jıl boyınsha",
+    "searchFilter": "Izlew: \"{query}\"",
+    "booksFound": "{count} kitap tabıladı",
+    "noBooksFound": "Heşbir kitap tabılmadı",
+    "clearFilters": "Süzgishlerti tazalaw"
+  },
+  "featuredBooks": {
+    "title": "Tanımlı kitaplar",
+    "subtitle": "Eng ko'p oqıw hám usınıs etilgen kitaplar",
+    "viewAll": "Barshesin kóriw"
+  },
+  "notFound": {
+    "title": "Bet tabılmadı",
+    "subtitle": "Keshiresiz, siz izlep jatqan bet joq yamasa kóshirilgen."
+  },
+  "hero": {
+    "title": "Bilim Xazınasına Xosh Kelipsiz",
+    "subtitle": "5000 nan artıq kitaplardı úyreniń, band etińiz hám oqıń",
+    "browseBooks": "Kitaplardı kóriw",
+    "learnMore": "Tolıq",
+    "booksCountBadge": "5000+ kitaplar"
+  },
+  "categories": {
+    "title": "Kategoriyalar",
+    "fiction": "Kórkerm ádebiyat",
+    "science": "Ilim",
+    "history": "Tariyxq",
+    "technology": "Texnologiya",
+    "art": "Óner",
+    "philosophy": "Falsafa",
+    "children": "Balalar ushın",
+    "academic": "Ilimiy",
+    "description": "Usınıs bag'ıstan kategoriyanı tanlap, jaña bilimlerdi ashıqıw"
+  },
+  "site": {
+    "name": "Kitapxana"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "common": {
+    "search": "Qidirish",
+    "searchPlaceholder": "Kitob, muallif yoki ISBN qidiring...",
+    "login": "Kirish",
+    "logout": "Chiqish",
+    "register": "Ro'yxatdan o'tish",
+    "home": "Bosh sahifa",
+    "catalog": "Katalog",
+    "myBooks": "Mening kitoblarim",
+    "profile": "Profil",
+    "settings": "Sozlamalar",
+    "language": "Til",
+    "theme": "Mavzu",
+    "dark": "Qorong'u",
+    "light": "Yorug'"
+  },
+  "hero": {
+    "title": "Bilim xazinasiga xush kelibsiz",
+    "subtitle": "5000 dan ortiq kitoblarni o'rganing, band qiling va o'qing",
+    "browseBooks": "Kitoblarni ko'rish",
+    "learnMore": "Batafsil"
+  },
+  "stats": {
+    "totalBooks": "Jami kitoblar",
+    "activeReaders": "Faol o'quvchilar",
+    "booksLoaned": "Berilgan kitoblar",
+    "newArrivals": "Yangi kitoblar"
+  },
+  "categories": {
+    "title": "Kategoriyalar",
+    "fiction": "Badiiy adabiyot",
+    "science": "Fan",
+    "history": "Tarix",
+    "technology": "Texnologiya",
+    "art": "San'at",
+    "philosophy": "Falsafa",
+    "children": "Bolalar uchun",
+    "academic": "Ilmiy"
+  },
+  "books": {
+    "available": "Mavjud",
+    "borrowed": "Band qilingan",
+    "reserved": "Bron qilingan",
+    "reserve": "Bron qilish",
+    "borrow": "Olish",
+    "return": "Qaytarish",
+    "details": "Batafsil",
+    "author": "Muallif",
+    "isbn": "ISBN",
+    "publisher": "Nashriyot",
+    "year": "Yil",
+    "pages": "Sahifalar",
+    "language": "Til",
+    "category": "Kategoriya",
+    "copies": "Nusxalar"
+  },
+  "specialCollections": {
+    "title": "Kitobxonlik tanlovi",
+    "subtitle": "O'qish tanlovlari uchun tavsiya etilgan kitoblar",
+    "viewAll": "Barchasini ko'rish"
+  },
+  "roles": {
+    "librarian": "Kutubxonachi",
+    "teacher": "O'qituvchi",
+    "student": "Talaba"
+  },
+  "notifications": {
+    "overdue": "Muddati o'tgan kitoblar",
+    "dueToday": "Bugun qaytarish kerak",
+    "newReservation": "Yangi bron"
+  },
+  "footer": {
+    "about": "Biz haqimizda",
+    "contact": "Aloqa",
+    "help": "Yordam",
+    "terms": "Foydalanish shartlari",
+    "privacy": "Maxfiylik siyosati",
+    "copyright": "© 2024 Kutubxona Boshqaruv Tizimi. Barcha huquqlar himoyalangan.",
+    "description": "Bilim xazinasiga xush kelibsiz. 5000 dan ortiq kitoblarni o'rganing va o'qing.",
+    "address": "Toshkent sh., Universitet ko'chasi 4"
+  },
+  "catalog": {
+    "title": "Katalog",
+    "subtitle": "Barcha kitoblarni ko'ring va o'zingizga keraklisini tanlang",
+    "categoryPlaceholder": "Kategoriya",
+    "sortPlaceholder": "Saralash",
+    "sortByTitle": "Nomi bo'yicha",
+    "sortByAuthor": "Muallif bo'yicha",
+    "sortByYear": "Yili bo'yicha",
+    "searchFilter": "Qidiruv: \"{query}\"",
+    "booksFound": "{count} ta kitob topildi",
+    "noBooksFound": "Hech qanday kitob topilmadi",
+    "clearFilters": "Filtrlarni tozalash"
+  },
+  "featuredBooks": {
+    "title": "Mashhur Kitoblar",
+    "subtitle": "Eng ko'p o'qilgan va tavsiya etilgan kitoblar",
+    "viewAll": "Barchasini ko'rish"
+  },
+  "notFound": {
+    "title": "Sahifa topilmadi",
+    "subtitle": "Kechirasiz, siz qidirayotgan sahifa mavjud emas yoki ko'chirilgan."
+  },
+  "hero": {
+    "title": "Bilim xazinasiga xush kelibsiz",
+    "subtitle": "5000 dan ortiq kitoblarni o'rganing, band qiling va o'qing",
+    "browseBooks": "Kitoblarni ko'rish",
+    "learnMore": "Batafsil",
+    "booksCountBadge": "5000+ kitoblar"
+  },
+  "categories": {
+    "title": "Kategoriyalar",
+    "fiction": "Badiiy adabiyot",
+    "science": "Fan",
+    "history": "Tarix",
+    "technology": "Texnologiya",
+    "art": "San'at",
+    "philosophy": "Falsafa",
+    "children": "Bolalar uchun",
+    "academic": "Ilmiy",
+    "description": "O'zingizga yoqqan kategoriyani tanlang va yangi bilimlarni kashf eting"
+  },
+  "site": {
+    "name": "Kutubxona"
+  }
+}

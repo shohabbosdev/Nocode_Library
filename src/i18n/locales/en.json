@@ -1,0 +1,127 @@
+{
+  "common": {
+    "search": "Search",
+    "searchPlaceholder": "Search for books, authors, or ISBN...",
+    "login": "Login",
+    "logout": "Logout",
+    "register": "Register",
+    "home": "Home",
+    "catalog": "Catalog",
+    "myBooks": "My Books",
+    "profile": "Profile",
+    "settings": "Settings",
+    "language": "Language",
+    "theme": "Theme",
+    "dark": "Dark",
+    "light": "Light"
+  },
+  "hero": {
+    "title": "Welcome to the Treasury of Knowledge",
+    "subtitle": "Explore, reserve, and read over 5,000 books",
+    "browseBooks": "Browse Books",
+    "learnMore": "Learn More"
+  },
+  "stats": {
+    "totalBooks": "Total Books",
+    "activeReaders": "Active Readers",
+    "booksLoaned": "Books Loaned",
+    "newArrivals": "New Arrivals"
+  },
+  "categories": {
+    "title": "Categories",
+    "fiction": "Fiction",
+    "science": "Science",
+    "history": "History",
+    "technology": "Technology",
+    "art": "Art",
+    "philosophy": "Philosophy",
+    "children": "Children",
+    "academic": "Academic"
+  },
+  "books": {
+    "available": "Available",
+    "borrowed": "Borrowed",
+    "reserved": "Reserved",
+    "reserve": "Reserve",
+    "borrow": "Borrow",
+    "return": "Return",
+    "details": "Details",
+    "author": "Author",
+    "isbn": "ISBN",
+    "publisher": "Publisher",
+    "year": "Year",
+    "pages": "Pages",
+    "language": "Language",
+    "category": "Category",
+    "copies": "Copies"
+  },
+  "specialCollections": {
+    "title": "Reader's Choice",
+    "subtitle": "Recommended books for reading contests",
+    "viewAll": "View All"
+  },
+  "roles": {
+    "librarian": "Librarian",
+    "teacher": "Teacher",
+    "student": "Student"
+  },
+  "notifications": {
+    "overdue": "Overdue Books",
+    "dueToday": "Due Today",
+    "newReservation": "New Reservation"
+  },
+  "footer": {
+    "about": "About Us",
+    "contact": "Contact",
+    "help": "Help",
+    "terms": "Terms of Service",
+    "privacy": "Privacy Policy",
+    "copyright": "© 2024 Library Management System. All rights reserved.",
+    "description": "Welcome to the treasury of knowledge. Explore and read over 5000 books.",
+    "address": "Tashkent city, University Street 4"
+  },
+  "catalog": {
+    "title": "Catalog",
+    "subtitle": "Browse all books and select the one you need",
+    "categoryPlaceholder": "Category",
+    "sortPlaceholder": "Sort by",
+    "sortByTitle": "By Title",
+    "sortByAuthor": "By Author",
+    "sortByYear": "By Year",
+    "searchFilter": "Search: \"{query}\"",
+    "booksFound": "{count} books found",
+    "noBooksFound": "No books found",
+    "clearFilters": "Clear filters"
+  },
+  "featuredBooks": {
+    "title": "Featured Books",
+    "subtitle": "Most read and recommended books",
+    "viewAll": "View All"
+  },
+  "notFound": {
+    "title": "Page Not Found",
+    "subtitle": "Sorry, the page you're looking for doesn't exist or has been moved."
+  },
+  "hero": {
+    "title": "Welcome to the Treasury of Knowledge",
+    "subtitle": "Explore, reserve, and read over 5,000 books",
+    "browseBooks": "Browse Books",
+    "learnMore": "Learn More",
+    "booksCountBadge": "5000+ books"
+  },
+  "categories": {
+    "title": "Categories",
+    "fiction": "Fiction",
+    "science": "Science",
+    "history": "History",
+    "technology": "Technology",
+    "art": "Art",
+    "philosophy": "Philosophy",
+    "children": "Children",
+    "academic": "Academic",
+    "description": "Choose your favorite category and discover new knowledge"
+  },
+  "site": {
+    "name": "Library"
+  }
+}
